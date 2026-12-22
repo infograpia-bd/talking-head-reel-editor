@@ -1,0 +1,25 @@
+{
+  "video": "assets/source.mp4",
+  "fps": 30,
+  "saturation": 1,
+  "segments": [
+    {"type": "talk", "start": 0, "end": 4, "zoom": 1.15, "cx": 0.5, "cy": 0.45,
+     "captions": [{"top": "পড়া মনে থাকে না?", "main": "৩টা সহজ টিপস", "emoji": "💡", "t": 0.3, "tMain": 1.6, "hl": 2.3}]},
+    {"type": "graphic", "start": 4, "end": 10, "bg": "navy", "title": {"text": "পড়ার ৩টা টিপস", "t": 4.1, "hl": 4.9},
+     "items": [
+       {"type": "pill", "text": "প্রতিদিন যা করবেন", "emoji": "📚", "color": "blue", "t": 4.6},
+       {"type": "iconCards", "cards": [
+         {"emoji": "⏰", "label": "সময়\nঠিক করুন", "t": 5.4}, {"emoji": "📝", "label": "নিজে\nলিখুন", "t": 6.6}, {"emoji": "🔁", "label": "আবার\nপড়ুন", "t": 7.8}]},
+       {"type": "pill", "text": "মাত্র ৩০ মিনিট", "emoji": "✅", "color": "green", "t": 8.8}]},
+    {"type": "talk", "start": 10, "end": 13, "zoom": 1.15, "cx": 0.5, "cy": 0.45,
+     "captions": [{"top": "সবচেয়ে জরুরি হলো", "main": "নিয়মিত পড়া", "t": 10.2, "tMain": 11, "hl": 11.7}]},
+    {"type": "graphic", "start": 13, "end": 20, "bg": "dawn", "title": {"text": "আজকের রুটিন", "t": 13.1, "hl": 13.9},
+     "items": [
+       {"type": "hero", "t": 13.3, "panels": [
+         {"kind": "prompt", "text": "একটা রুটিন বানাও", "t": 13.5}, {"kind": "chart", "emoji": "📈", "text": "মনে রাখার হার", "color": "blue", "t": 15.6}, {"kind": "icon", "emoji": "🏆", "text": "লক্ষ্য পূরণ", "color": "orange", "t": 17.7}]},
+       {"type": "checklist", "t": 13.5, "items": [
+         {"emoji": "🤖", "text": "AI দিয়ে Routine", "t": 13.9}, {"emoji": "📈", "text": "প্রতিদিন Progress", "t": 15.8}, {"emoji": "🏆", "text": "সপ্তাহে একটা Goal", "t": 17.9}]}]},
+    {"type": "talk", "start": 20, "end": 22.5, "zoom": 1.15, "cx": 0.5, "cy": 0.45,
+     "captions": [{"top": "আজ থেকেই", "main": "শুরু করুন", "emoji": "🚀", "t": 20.2, "tMain": 20.7, "hl": 21.3}]}
+  ]
+}
